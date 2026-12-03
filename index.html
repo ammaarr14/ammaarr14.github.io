@@ -9,6 +9,8 @@
 
 <body>
 
+<div class="aws-background" aria-hidden="true"></div>
+<div class="docker-background" aria-hidden="true"></div>
 <div class="linux-background" aria-hidden="true"></div>
 
 <header>
@@ -120,14 +122,40 @@
 <section id="certifications">
     <div class="container">
         <h3>Certifications & Professional Development</h3>
-        <p>AWS Cloud Technical Essentials - Coursera (in progress)</p>
-        <p>Introduction to Git - DataCamp</p>
-        <p>Critical Thinking in the AI Era - HP LIFE</p>
-        <p>Cyber Job Simulation - Deloitte / Forage</p>
-        <p>Introduction to Python Programming - University of Pennsylvania / Coursera</p>
-        <p>Practical DevOps Learning Roadmap - 15 of 84 days (ongoing)</p>
+        <div class="certificate-grid">
+            <button class="certificate-card" type="button" data-certificate-title="Introduction to Git - DataCamp" data-certificate-image="gitcert.jfif">
+                <img src="gitcert.jfif" alt="" loading="lazy">
+                <span>Introduction to Git - DataCamp</span>
+            </button>
+            <button class="certificate-card" type="button" data-certificate-title="Critical Thinking in the AI Era - HP LIFE" data-certificate-image="hplifecert.png">
+                <img src="hplifecert.png" alt="" loading="lazy">
+                <span>Critical Thinking in the AI Era - HP LIFE</span>
+            </button>
+            <button class="certificate-card" type="button" data-certificate-title="Cyber Job Simulation - Deloitte / Forage" data-certificate-image="cybercert.png">
+                <img src="cybercert.png" alt="" loading="lazy">
+                <span>Cyber Job Simulation - Deloitte / Forage</span>
+            </button>
+            <button class="certificate-card" type="button" data-certificate-title="Introduction to Python Programming - University of Pennsylvania / Coursera" data-certificate-image="pythoncert.jfif">
+                <img src="pythoncert.jfif" alt="" loading="lazy">
+                <span>Introduction to Python Programming - University of Pennsylvania / Coursera</span>
+            </button>
+        </div>
+        <div class="development-list">
+            <p>AWS Cloud Technical Essentials - Coursera (in progress)</p>
+            <p>Practical DevOps Learning Roadmap - 15 of 84 days (ongoing)</p>
+        </div>
     </div>
 </section>
+
+<dialog class="certificate-dialog" aria-labelledby="certificate-dialog-title">
+    <div class="certificate-dialog-content">
+        <div class="certificate-dialog-header">
+            <h2 id="certificate-dialog-title"></h2>
+            <button class="certificate-dialog-close" type="button">Close</button>
+        </div>
+        <img class="certificate-dialog-image" src="" alt="">
+    </div>
+</dialog>
 
 <section id="contact">
     <div class="container">
@@ -175,7 +203,36 @@
         link.addEventListener("click", () => setNavigationOpen(false));
     });
 
+    const certificateDialog = document.querySelector(".certificate-dialog");
+    const certificateDialogTitle = document.querySelector("#certificate-dialog-title");
+    const certificateDialogImage = document.querySelector(".certificate-dialog-image");
+
+    document.querySelectorAll(".certificate-card").forEach((card) => {
+        card.addEventListener("click", () => {
+            certificateDialogTitle.textContent = card.dataset.certificateTitle;
+            certificateDialogImage.src = card.dataset.certificateImage;
+            certificateDialogImage.alt = card.dataset.certificateTitle;
+            certificateDialog.showModal();
+        });
+    });
+
+    document.querySelector(".certificate-dialog-close").addEventListener("click", () => {
+        certificateDialog.close();
+    });
+
+    certificateDialog.addEventListener("click", (event) => {
+        if (event.target === certificateDialog) {
+            certificateDialog.close();
+        }
+    });
+
     document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && certificateDialog.open) {
+            event.preventDefault();
+            certificateDialog.close();
+            return;
+        }
+
         if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
             setNavigationOpen(false);
             menuToggle.focus();
