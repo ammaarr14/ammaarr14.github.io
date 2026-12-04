@@ -56,7 +56,7 @@ body::after {
     position: fixed;
     z-index: -1;
     top: 42vh;
-    left: 32vw;
+    left: 37vw;
     width: min(34vw, 420px);
     aspect-ratio: 4 / 3;
     pointer-events: none;
@@ -64,6 +64,21 @@ body::after {
     opacity: 0.18;
     mix-blend-mode: screen;
     mask-image: radial-gradient(ellipse at center, #000 35%, transparent 80%);
+    animation: linux-float 36s ease-in-out infinite alternate;
+}
+
+.git-background {
+    position: fixed;
+    z-index: -1;
+    top: 15vh;
+    left: 2vw;
+    width: min(17vw, 200px);
+    aspect-ratio: 1;
+    pointer-events: none;
+    background: url("git.svg") center / contain no-repeat;
+    opacity: 0.12;
+    mix-blend-mode: screen;
+    mask-image: radial-gradient(ellipse at center, #000 36%, transparent 80%);
     animation: linux-float 36s ease-in-out infinite alternate;
 }
 
@@ -699,7 +714,7 @@ footer {
 
     .docker-background {
         top: 22vh;
-        left: 3vw;
+        left: calc(4vw + clamp(84px, 19vw, 145px) + 12px);
         width: clamp(120px, 32vw, 200px);
     }
 
@@ -711,9 +726,15 @@ footer {
 
     .linux-background {
         top: 43vh;
-        left: 32vw;
+        left: 37vw;
         width: clamp(140px, 36vw, 280px);
         opacity: 0.12;
+    }
+
+    .git-background {
+        top: 25vh;
+        left: 4vw;
+        width: clamp(84px, 19vw, 145px);
     }
 
     header {
@@ -842,7 +863,8 @@ footer {
     body::after,
     .docker-background,
     .aws-background,
-    .linux-background {
+    .linux-background,
+    .git-background {
         animation: none;
     }
 }
