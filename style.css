@@ -2,8 +2,8 @@
 body {
     position: relative;
     isolation: isolate;
-    background-color: #0a0a0f;
-    background-image: 
+    background-color: #000;
+    background-image:
         radial-gradient(ellipse at top left, rgba(0, 200, 180, 0.18) 0%, transparent 30%),
         radial-gradient(ellipse at bottom right, rgba(0, 200, 180, 0.18) 0%, transparent 30%);
 }
@@ -17,6 +17,8 @@ svg{width:20px;height:20px;flex:none}
 :focus-visible{outline:2px solid #34d399;outline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px;width:100%}
 section{padding:88px 0}
+main{position:relative;isolation:isolate}
+main>section{position:relative;z-index:1}
 
 .topbar{position:fixed;inset:0 0 auto;z-index:100;border-bottom:1px solid transparent;transition:.3s;animation:drop .5s both}
 .topbar.scrolled,.topbar.open{background:rgba(0,0,0,.8);backdrop-filter:blur(12px);border-color:rgba(255,255,255,.1)}
@@ -29,12 +31,15 @@ section{padding:88px 0}
 .menu-toggle span{width:20px;height:2px;background:#fff}
 
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;text-align:center;padding:100px 0 90px}
-.dots{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.dots{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
 .dots i{position:absolute;width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.3);opacity:0;animation:twinkle 4s infinite}
 .hero .wrap{position:relative;display:flex;flex-direction:column;align-items:center}
 .hero .wrap>*{animation:up .8s both}
 .hero .wrap>:nth-child(2){animation-delay:.15s}.hero .wrap>:nth-child(3){animation-delay:.25s}.hero .wrap>:nth-child(4){animation-delay:.35s}.hero .wrap>:nth-child(5){animation-delay:.45s}.hero .wrap>:nth-child(6){animation-delay:.55s}
-.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 40%;border:2px solid rgba(52,211,153,.6);box-shadow:0 0 45px rgba(0,200,180,.3);margin-bottom:22px}
+.avatar-frame{width:180px;height:180px;overflow:hidden;border:2px solid rgba(52,211,153,.6);border-radius:50%;box-shadow:0 0 45px rgba(0,200,180,.3);margin-bottom:22px;cursor:default;transition:box-shadow .25s ease}
+.avatar{width:112%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%;transform:translateX(-9%);transition:transform .25s ease;image-rendering:auto}
+.avatar-frame:hover{box-shadow:0 0 45px rgba(52,211,153,.45)}
+.avatar:hover{transform:translateX(-9%) scale(1.08)}
 .hello{color:#34d399;letter-spacing:.08em;font-size:17px}
 h1{font-size:clamp(40px,7vw,68px);font-weight:600;line-height:1.15;margin:8px 0 14px}
 .role{font-size:clamp(20px,3vw,31px);color:#d1d5db;max-width:880px;line-height:1.45}
