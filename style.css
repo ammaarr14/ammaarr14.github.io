@@ -1,4 +1,4 @@
-/* Background and corner glow: unchanged from the original site */
+/* Background and corner glow */
 body {
     position: relative;
     isolation: isolate;
@@ -6,166 +6,6 @@ body {
     background-image: 
         radial-gradient(ellipse at top left, rgba(0, 200, 180, 0.18) 0%, transparent 30%),
         radial-gradient(ellipse at bottom right, rgba(0, 200, 180, 0.18) 0%, transparent 30%);
-}
-
-body::before,
-body::after {
-    content: "";
-    position: fixed;
-    z-index: -1;
-    pointer-events: none;
-    background-repeat: no-repeat;
-    background-size: contain;
-    opacity: 0.1;
-    filter: saturate(0.8);
-    mask-image: radial-gradient(ellipse, #000 42%, transparent 78%);
-}
-
-body::before {
-    top: 12vh;
-    right: 2vw;
-    width: min(46vw, 580px);
-    aspect-ratio: 622 / 334;
-    background-image: url("assets/img/devops.png");
-    animation: devops-float 30s ease-in-out infinite alternate;
-}
-
-body::after {
-    bottom: 9vh;
-    left: 2vw;
-    width: min(40vw, 480px);
-    aspect-ratio: 576 / 219;
-    background-image: url("assets/img/ubuntu.png");
-    animation: ubuntu-float 34s ease-in-out infinite alternate;
-}
-
-.linux-background {
-    position: fixed;
-    z-index: -1;
-    top: 42vh;
-    left: 37vw;
-    width: min(34vw, 420px);
-    aspect-ratio: 4 / 3;
-    pointer-events: none;
-    background: url("assets/img/linux.jpg") center / contain no-repeat;
-    opacity: 0.18;
-    mix-blend-mode: screen;
-    mask-image: radial-gradient(ellipse at center, #000 35%, transparent 80%);
-    animation: linux-float 36s ease-in-out infinite alternate;
-}
-
-.git-background {
-    position: fixed;
-    z-index: -1;
-    top: 15vh;
-    left: 2vw;
-    width: min(17vw, 200px);
-    aspect-ratio: 1;
-    pointer-events: none;
-    background: url("assets/img/git.svg") center / contain no-repeat;
-    opacity: 0.12;
-    mix-blend-mode: screen;
-    mask-image: radial-gradient(ellipse at center, #000 36%, transparent 80%);
-    animation: linux-float 36s ease-in-out infinite alternate;
-}
-
-.docker-background {
-    position: fixed;
-    z-index: -1;
-    top: 12vh;
-    left: 24vw;
-    width: min(24vw, 300px);
-    aspect-ratio: 1;
-    pointer-events: none;
-    background: url("assets/img/docker.png") center / contain no-repeat;
-    opacity: 0.13;
-    filter: invert(1) hue-rotate(180deg);
-    mix-blend-mode: screen;
-    mask-image: radial-gradient(ellipse at center, #000 36%, transparent 80%);
-    animation: devops-float 30s ease-in-out infinite alternate;
-}
-
-.aws-background {
-    position: fixed;
-    z-index: -1;
-    top: 64vh;
-    right: 4vw;
-    width: min(26vw, 300px, 30vh);
-    aspect-ratio: 1;
-    pointer-events: none;
-    background: url("assets/img/aws.png") center / contain no-repeat;
-    opacity: 0.18;
-    mix-blend-mode: screen;
-    mask-image: radial-gradient(ellipse at center, #000 55%, transparent 120%);
-    animation: devops-float 30s ease-in-out infinite alternate;
-}
-
-@keyframes devops-float {
-    from { transform: translate3d(0, -10px, 0) rotate(-1deg); }
-    to { transform: translate3d(-12px, 12px, 0) rotate(1deg); }
-}
-
-@keyframes ubuntu-float {
-    from { transform: translate3d(0, 10px, 0) rotate(1deg); }
-    to { transform: translate3d(12px, -10px, 0) rotate(-1deg); }
-}
-
-@keyframes linux-float {
-    from { transform: translate3d(-8px, 8px, 0) rotate(-1deg); }
-    to { transform: translate3d(8px, -8px, 0) rotate(1deg); }
-}
-
-@media (max-width: 768px) {
-    body::before {
-        top: 22vh;
-        right: -8vw;
-        width: 60vw;
-        opacity: 0.07;
-    }
-
-    body::after {
-        bottom: 7vh;
-        left: -8vw;
-        width: 56vw;
-        opacity: 0.07;
-    }
-
-    .docker-background {
-        top: 22vh;
-        left: calc(4vw + clamp(84px, 19vw, 145px) + 12px);
-        width: clamp(120px, 32vw, 200px);
-    }
-
-    .aws-background {
-        top: clamp(360px, 56vh, 470px);
-        right: 3vw;
-        width: clamp(120px, 32vw, 200px);
-    }
-
-    .linux-background {
-        top: 43vh;
-        left: 37vw;
-        width: clamp(140px, 36vw, 280px);
-        opacity: 0.12;
-    }
-
-    .git-background {
-        top: 25vh;
-        left: 4vw;
-        width: clamp(84px, 19vw, 145px);
-    }
-
-}
-
-@media (prefers-reduced-motion: reduce) {
-    body::before,
-    body::after,
-    .docker-background,
-    .aws-background,
-    .linux-background,
-    .git-background {
-        animation: none;
-    }
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
@@ -232,12 +72,22 @@ h1{font-size:clamp(40px,7vw,68px);font-weight:600;line-height:1.15;margin:8px 0 
 .chip,.tag{display:inline-block;background:rgba(16,185,129,.18);border:1px solid rgba(16,185,129,.3);color:#34d399;border-radius:99px;padding:6px 14px;font-size:13px}
 .journey{padding:28px}
 .journey h3{font-size:20px;margin-bottom:22px}
-.timeline{list-style:none;position:relative}
-.timeline>li{position:relative;padding:0 0 18px 28px}
-.timeline>li::before{content:"";position:absolute;left:4px;top:6px;width:11px;height:11px;border-radius:50%;background:#0a0a0f;border:2px solid #34d399;z-index:1}
-.timeline>li::after{content:"";position:absolute;left:9px;top:12px;bottom:-8px;width:1px;background:linear-gradient(#34d399,#60a5fa);opacity:.45}
-.timeline>li:last-child{padding-bottom:0}.timeline>li:last-child::after{display:none}
-.timeline>li.now::before{background:#34d399;box-shadow:0 0 0 5px rgba(52,211,153,.2)}
+.gitgraph{position:relative}
+.gitgraph svg{position:absolute;left:0;top:0;width:44px;height:100%;overflow:visible;fill:none}
+.timeline{list-style:none}
+.timeline>li{position:relative;padding:0 0 22px 50px}
+.timeline>li:last-child{padding-bottom:0}
+.gitgraph path{stroke-width:2.5;stroke-linecap:round}
+.gitgraph circle{fill:#0a0a0f;stroke-width:2.5;transform-box:fill-box;transform-origin:center;transition:transform .35s cubic-bezier(.3,2,.5,1)}
+.gitgraph circle.off{transform:scale(0)}
+.gitgraph .star{transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.3,2,.5,1)}
+.gitgraph .star.off{transform:scale(0)}
+.gitgraph .star circle{fill:#34d399;stroke:none;animation:ring 1.8s ease-out infinite}
+.gitgraph .star text{fill:#34d399;font:700 30px ui-monospace,Consolas,monospace;text-anchor:middle}
+.gitgraph .star .core{fill:#0a0a0f;stroke:#34d399;animation:none}
+.js .timeline>li{transition:opacity .5s,translate .5s}
+.js .timeline>li.off{opacity:0;translate:12px 0}
+@keyframes ring{from{transform:scale(1);opacity:.5}to{transform:scale(2);opacity:0}}
 .timeline time{color:#34d399;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .timeline h4{font-size:15px;font-weight:600}
 .timeline p{color:#9ca3af;font-size:13.5px}
