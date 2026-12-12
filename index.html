@@ -1,250 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Ammaar Abdullah | Portfolio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ammaar Abdullah | Portfolio</title>
+<meta name="description" content="Ammaar Abdullah, Computer Science undergraduate building skills in DevOps and cloud computing.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-
 <body>
-
 <div class="aws-background" aria-hidden="true"></div>
 <div class="docker-background" aria-hidden="true"></div>
 <div class="linux-background" aria-hidden="true"></div>
 <div class="git-background" aria-hidden="true"></div>
 
-<header>
-    <h1>A.square<sup>2</sup></h1>
-    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-    </button>
-    <nav id="primary-navigation">
-        <a href="#about-details">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+<nav class="topbar" aria-label="Main"><div class="wrap">
+<a class="brand" href="#home">A.square<sup>2</sup></a>
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+<div class="navlinks" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div>
+</div></nav>
 
-<section id="about" class="hero-section">
-    <div class="hero-container">
-        <h1 class="hero-text">Hi, I'm Ammaar...</h1>
-        <div class="about-image">
-            <div class="about-image-frame">
-                <img src="newportfoliopicture.jpeg" alt="Ammaar Abdullah">
-            </div>
-        </div>
-    </div>
+<main>
+<section id="home" class="hero">
+<div class="dots" aria-hidden="true"></div>
+<div class="wrap">
+<img class="avatar" src="assets/img/profile.jpg" alt="Ammaar Abdullah">
+<p class="hello">Hello, I'm</p>
+<h1>Ammaar Abdullah</h1>
+<p class="role">I'm a <span class="grad-a">Computer Science Undergraduate</span> focusing on <span class="grad-b">DevOps &amp; Cloud</span></p>
+<p class="intro">I enjoy working with Linux, Git and Docker, and I'm learning how to build and deploy software reliably on the cloud.</p>
+<div class="actions"><a class="btn" href="#projects">View My Work</a><div class="socials"><a class="round" href="https://github.com/ammaarr14" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a><a class="round" href="https://www.linkedin.com/in/ammaarr" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a class="round" href="mailto:ammaar1232005@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a></div></div>
+</div>
+<a class="scroll" href="#about" aria-label="Scroll to About"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
 </section>
 
-<section id="about-details">
-    <div class="about-container">
-        <div class="about-text">
-            <h2>About Me</h2>
-            <p>
-                I'm a Computer Science undergraduate building my skills in DevOps
-                and cloud computing. I have foundational experience with Linux administration, networking,
-                Git and GitHub, C++, and Python. I'm currently learning AWS and exploring cloud infrastructure,
-                automation, and reliable software deployment.
-            </p>
-            <a href="Ammaar_Abdullah_CV..pdf" download class="btn">Download CV</a>
-        </div>
-    </div>
-</section>
+<section id="about"><div class="wrap">
+<header class="section-head reveal"><h2>About Me</h2><div class="rule a"></div></header>
+<div class="about-grid">
+<div class="about-text reveal">
+<h3>Building my way into DevOps, one step at a time</h3>
+<p>I'm a Computer Science undergraduate building my skills in DevOps and cloud computing. I have foundational experience with Linux administration, networking, Git and GitHub, C++ and Python.</p>
+<p>I'm currently learning AWS and exploring cloud infrastructure, automation and reliable software deployment.</p>
+<div class="chips"><span class="chip">Problem Solver</span><span class="chip">Team Player</span><span class="chip">Quick Learner</span><span class="chip">Detail Oriented</span></div>
+<a class="btn" href="assets/Ammaar_Abdullah_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download CV</a>
+</div>
+<div class="card journey reveal"><h3>My Journey</h3><ol class="timeline"><li><time>Sep 2024</time><h4>Started BS Computer Science</h4><p>Bahria University, Islamabad.</p></li><li><time>Jan 2025</time><h4>First website</h4><p>Built my first HTML &amp; CSS website as a team project with friends.</p></li><li><time>Mar 2026</time><h4>First portfolio</h4><p>Designed and published my first portfolio website.</p></li><li><time>Jun 2026</time><h4>Python</h4><p>Started learning Python programming on Coursera.</p></li><li><time>Jul 2026</time><h4>JavaScript</h4><p>Took a short JavaScript course from freeCodeCamp.</p></li><li><time>Oct 2026</time><h4>DevOps roadmap</h4><p>Began a personalised DevOps learning roadmap.</p></li><li><time>Nov 2026</time><h4>AWS</h4><p>Started AWS Cloud Technical Essentials on Coursera.</p></li><li class="now"><time>Dec 2026 · Now</time><h4>Current status: DevOps</h4><ul class="learned"><li>Linux fundamentals and administration</li><li>Linux networking and package management</li><li>Git fundamentals, branching and merging</li><li>GitHub remote repositories</li><li>Pull requests and code reviews</li><li>Professional Git collaboration workflows</li><li>Deployed my first Docker container running an Nginx server on localhost</li></ul><p class="mini-title">Certifications completed</p><div class="mini-certs"><a href="#certifications">Introduction to Git</a><a href="#certifications">Critical Thinking in the AI Era</a><a href="#certifications">AWS Cloud Technical Essentials</a><a href="#certifications">Introduction to Python Programming</a></div></li></ol></div>
+</div></div></section>
 
-<section id="skills">
-    <div class="container">
-        <h3>Skills</h3>
-        <div class="skills-row">
-            <span class="skill-item">Linux (Ubuntu)</span>
-            <span class="skill-item">C++</span>
-            <span class="skill-item">Python</span>
-            <span class="skill-item">Git & GitHub</span>
-            <span class="skill-item">Networking Fundamentals</span>
-            <span class="skill-item">AWS (EC2, S3, VPC & AMI)</span>
-            <span class="skill-item">HTML & CSS</span>
-        </div>
-    </div>
-</section>
+<section id="skills"><div class="wrap">
+<header class="section-head reveal"><h2>Skills</h2><div class="rule b"></div><p>The technologies and tools I work with and am learning</p></header>
+<div class="grid three"><article class="card skill-card reveal"><h3>DevOps &amp; Cloud</h3><div class="skill"><div><span>Linux (Ubuntu)</span><small>Comfortable</small></div><div class="bar"><i class="g1" style="--w:100%"></i></div></div><div class="skill"><div><span>Networking Fundamentals</span><small>Foundational</small></div><div class="bar"><i class="g2" style="--w:66%"></i></div></div><div class="skill"><div><span>AWS (EC2, S3, VPC &amp; AMI)</span><small>Foundational</small></div><div class="bar"><i class="g3" style="--w:66%"></i></div></div><div class="skill"><div><span>Docker</span><small>Learning</small></div><div class="bar"><i class="g4" style="--w:33%"></i></div></div></article><article class="card skill-card reveal"><h3>Programming &amp; Web</h3><div class="skill"><div><span>C++</span><small>Foundational</small></div><div class="bar"><i class="g5" style="--w:66%"></i></div></div><div class="skill"><div><span>Python</span><small>Foundational</small></div><div class="bar"><i class="g6" style="--w:66%"></i></div></div><div class="skill"><div><span>HTML &amp; CSS</span><small>Comfortable</small></div><div class="bar"><i class="g7" style="--w:100%"></i></div></div><div class="skill"><div><span>JavaScript</span><small>Learning</small></div><div class="bar"><i class="g8" style="--w:33%"></i></div></div></article><article class="card skill-card reveal"><h3>Tools &amp; Workflow</h3><div class="skill"><div><span>Git &amp; GitHub</span><small>Comfortable</small></div><div class="bar"><i class="g9" style="--w:100%"></i></div></div><div class="skill"><div><span>Branching &amp; Merging</span><small>Comfortable</small></div><div class="bar"><i class="g10" style="--w:100%"></i></div></div><div class="skill"><div><span>Pull Requests &amp; Reviews</span><small>Foundational</small></div><div class="bar"><i class="g11" style="--w:66%"></i></div></div><div class="skill"><div><span>Package Management</span><small>Foundational</small></div><div class="bar"><i class="g12" style="--w:66%"></i></div></div></article></div>
+<div class="stack reveal"><h3>Technologies I Work With</h3><div><span class="tech">Linux</span><span class="tech">Ubuntu</span><span class="tech">Git</span><span class="tech">GitHub</span><span class="tech">Docker</span><span class="tech">Nginx</span><span class="tech">AWS</span><span class="tech">C++</span><span class="tech">Python</span><span class="tech">JavaScript</span><span class="tech">HTML</span><span class="tech">CSS</span></div></div>
+</div></section>
 
-<section id="projects">
-    <div class="container">
-        <h4>Projects</h4>
-        <div class="projects-grid">
-            <a href="https://github.com/ammaarr14/LearningLog_DevopsJourney" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card">
-                    <h3>DevOps Learning Log</h3>
-                    <p>HTML, CSS & JavaScript</p>
-                    <small class="click-text">Click to view</small>
-                </div>
-            </a>
-            <a href="https://github.com/ammaarr14/Food-panda-lite" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card">
-                    <h3>Food Ordering System</h3>
-                    <p>C++</p>
-                    <small class="click-text">Click to view</small>
-                </div>
-            </a>
-            <a href="https://ammaarr14.github.io" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card">
-                    <h3>Personal Portfolio Website</h3>
-                    <p>HTML & CSS</p>
-                    <small class="click-text">Click to view</small>
-                </div>
-            </a>
-            <a href="https://github.com/ammaarr14/custom-nginx-docker" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card">
-                    <h3>Custom Nginx Website</h3>
-                    <p>Docker, Nginx, HTML & CSS</p>
-                    <small class="click-text">Click to view</small>
-                </div>
-            </a>
-        </div>
-    </div>
-</section>
+<section id="projects"><div class="wrap">
+<header class="section-head reveal"><h2>Projects</h2><div class="rule a"></div><p>Things I've built while learning</p></header>
+<div class="grid two"><article class="card project reveal"><div class="shot"><img src="assets/projects/learning-log.jpg" alt="Preview of DevOps Learning Log" loading="lazy"><div class="links"><a href="https://github.com/ammaarr14/LearningLog_DevopsJourney" target="_blank" rel="noopener noreferrer" aria-label="DevOps Learning Log on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a></div></div><div class="body"><h3>DevOps Learning Log</h3><p>A browser app to organise and track daily technical learning, with note editing, revision tracking, search, category filters and JSON backup.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div></article><article class="card project reveal"><div class="shot"><img src="assets/projects/food.jpg" alt="Preview of Diet and Workout Planner" loading="lazy"><div class="links"><a href="https://github.com/ammaarr14/Food-panda-lite" target="_blank" rel="noopener noreferrer" aria-label="Diet and Workout Planner on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a></div></div><div class="body"><h3>Diet and Workout Planner</h3><p>A console-based planner that creates a user profile, suggests workout and diet plans by fitness goal, calculates BMI and saves data to a file.</p><div class="tags"><span class="tag">C++</span><span class="tag">File handling</span><span class="tag">Console</span></div></div></article><article class="card project reveal"><div class="shot"><img src="assets/projects/portfolio.jpg" alt="Preview of Personal Portfolio Website" loading="lazy"><div class="links"><a href="https://github.com/ammaarr14/ammaarr14.github.io" target="_blank" rel="noopener noreferrer" aria-label="Personal Portfolio Website on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a><a href="https://ammaarr14.github.io" target="_blank" rel="noopener noreferrer" aria-label="Visit Personal Portfolio Website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></div></div><div class="body"><h3>Personal Portfolio Website</h3><p>A responsive portfolio showcasing my journey, projects, skills and certificates.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div></article><article class="card project reveal"><div class="shot"><img src="assets/projects/nginx.jpg" alt="Preview of Custom Nginx Website" loading="lazy"><div class="links"><a href="https://github.com/ammaarr14/custom-nginx-docker" target="_blank" rel="noopener noreferrer" aria-label="Custom Nginx Website on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a></div></div><div class="body"><h3>Custom Nginx Website</h3><p>A custom static website containerised with my own Dockerfile on Nginx, run on Ubuntu with host port 9090 mapped to container port 80.</p><div class="tags"><span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">HTML &amp; CSS</span><span class="tag">Linux</span></div></div></article></div>
+<div class="center reveal"><a class="btn outline" href="https://github.com/ammaarr14?tab=repositories" target="_blank" rel="noopener noreferrer">View All Projects</a></div>
+</div></section>
 
-<section id="education">
-    <div class="container">
-        <h3>Education</h3>
-        <p><strong>BS Computer Science</strong> - Bahria University, E-8 Islamabad<br>
-            Expected graduation: June 2028 | Current CGPA: 3.13</p>
-        <p><strong>F.Sc. Pre-Engineering</strong> - Punjab College of Information Technology (PCIT), Rawalpindi<br>
-            2023 | 822/1100 (74.72%)</p>
-        <p><strong>Secondary School Certificate (Matriculation), Science</strong> - The Educators, Rawalpindi<br>
-            2021 | 1050/1100 (95.45%)</p>
-    </div>
-</section>
+<section id="education"><div class="wrap">
+<header class="section-head reveal"><h2>Education</h2><div class="rule b"></div></header>
+<div class="grid three"><article class="card edu reveal"><time>Expected June 2028</time><h3>BS Computer Science</h3><p>Bahria University, E-8 Islamabad</p><span class="chip">Current CGPA: 3.13</span></article><article class="card edu reveal"><time>2023</time><h3>F.Sc. Pre-Engineering</h3><p>Punjab College of Information Technology (PCIT), Rawalpindi</p><span class="chip">822/1100 (74.72%)</span></article><article class="card edu reveal"><time>2021</time><h3>Matriculation (SSC), Science</h3><p>The Educators, Rawalpindi</p><span class="chip">1050/1100 (95.45%)</span></article></div>
+</div></section>
 
-<section id="certifications">
-    <div class="container">
-        <h3>Certifications & Professional Development</h3>
-        <div class="certificate-grid">
-            <button class="certificate-card" type="button" data-certificate-title="Introduction to Git - DataCamp" data-certificate-image="gitcert.jfif">
-                <img src="gitcert.jfif" alt="" loading="lazy">
-                <span>Introduction to Git - DataCamp</span>
-            </button>
-            <button class="certificate-card" type="button" data-certificate-title="Critical Thinking in the AI Era - HP LIFE" data-certificate-image="hplifecert.png">
-                <img src="hplifecert.png" alt="" loading="lazy">
-                <span>Critical Thinking in the AI Era - HP LIFE</span>
-            </button>
-            <button class="certificate-card" type="button" data-certificate-title="AWS Cloud Technical Essentials - Amazon Web Services / Coursera" data-certificate-image="AWSCTE_Certificate_page-0001.jpg">
-                <img src="AWSCTE_Certificate_page-0001.jpg" alt="" loading="lazy">
-                <span>AWS Cloud Technical Essentials - Amazon Web Services / Coursera</span>
-            </button>
-            <button class="certificate-card" type="button" data-certificate-title="Introduction to Python Programming - University of Pennsylvania / Coursera" data-certificate-image="pythoncert.jfif">
-                <img src="pythoncert.jfif" alt="" loading="lazy">
-                <span>Introduction to Python Programming - University of Pennsylvania / Coursera</span>
-            </button>
-        </div>
-        <div class="development-list">
-            <p>Practical DevOps Learning Roadmap - 84 days (ongoing)</p>
-        </div>
-    </div>
-</section>
+<section id="certifications"><div class="wrap">
+<header class="section-head reveal"><h2>Certificates</h2><div class="rule a"></div><p>Click a certificate to view it</p></header>
+<div class="grid four"><button class="card cert reveal" type="button" data-title="Introduction to Git - DataCamp" data-img="assets/certificates/git.jpg"><span class="shot"><img src="assets/certificates/git.jpg" alt="" loading="lazy"></span><span class="body"><strong>Introduction to Git</strong><span>DataCamp</span><em>Git</em></span></button><button class="card cert reveal" type="button" data-title="Critical Thinking in the AI Era - HP LIFE" data-img="assets/certificates/hp-life.jpg"><span class="shot"><img src="assets/certificates/hp-life.jpg" alt="" loading="lazy"></span><span class="body"><strong>Critical Thinking in the AI Era</strong><span>HP LIFE</span><em>Critical Thinking</em></span></button><button class="card cert reveal" type="button" data-title="AWS Cloud Technical Essentials - Amazon Web Services / Coursera" data-img="assets/certificates/aws.jpg"><span class="shot"><img src="assets/certificates/aws.jpg" alt="" loading="lazy"></span><span class="body"><strong>AWS Cloud Technical Essentials</strong><span>Amazon Web Services / Coursera</span><em>AWS</em></span></button><button class="card cert reveal" type="button" data-title="Introduction to Python Programming - University of Pennsylvania / Coursera" data-img="assets/certificates/python.jpg"><span class="shot"><img src="assets/certificates/python.jpg" alt="" loading="lazy"></span><span class="body"><strong>Introduction to Python Programming</strong><span>University of Pennsylvania / Coursera</span><em>Python</em></span></button></div>
+<p class="ongoing reveal"><span></span>Practical DevOps Learning Roadmap, 84 days (ongoing)</p>
+</div></section>
 
-<dialog class="certificate-dialog" aria-labelledby="certificate-dialog-title">
-    <div class="certificate-dialog-content">
-        <div class="certificate-dialog-header">
-            <h2 id="certificate-dialog-title"></h2>
-            <button class="certificate-dialog-close" type="button">Close</button>
-        </div>
-        <img class="certificate-dialog-image" src="" alt="">
-    </div>
+<section id="contact"><div class="wrap">
+<header class="section-head reveal"><h2>Contact</h2><div class="rule b"></div></header>
+<div class="connect"><h3 class="reveal">Let's connect</h3>
+<p class="reveal">I'm always happy to hear about opportunities, projects or a good chat about DevOps and the cloud.</p>
+<a class="contact reveal" href="mailto:ammaar1232005@gmail.com" ><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span><small>Email</small>ammaar1232005@gmail.com</span></a><a class="contact reveal" href="https://www.linkedin.com/in/ammaarr" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span><small>LinkedIn</small>linkedin.com/in/ammaarr</span></a><a class="contact reveal" href="https://github.com/ammaarr14" target="_blank" rel="noopener noreferrer"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span><span><small>GitHub</small>github.com/ammaarr14</span></a></div>
+<footer><p>© 2026 Ammaar Abdullah. All rights reserved.</p><p><em>"Carpe Diem"</em></p></footer>
+</div></section>
+</main>
+
+<dialog class="viewer" aria-labelledby="viewer-title">
+<div class="viewer-head"><h2 id="viewer-title"></h2><button type="button">Close</button></div>
+<img src="data:," alt="">
 </dialog>
-
-<section id="contact">
-    <div class="container">
-        <h5>Contact</h5>
-        <div class="contact-grid">
-            <a href="mailto:ammaar1232005@gmail.com" class="contact-card">
-                <img src="Gmail_icon_(2020).svg.webp" alt="Email" class="contact-icon-img">
-                <h3>Email</h3>
-                <p>ammaar1232005@gmail.com</p>
-            </a>
-            <a href="https://www.linkedin.com/in/ammaarr" target="_blank" class="contact-card">
-                <img src="linkedin-logo-linkedin-icon-transparent-free-png.webp" alt="LinkedIn" class="contact-icon-img">
-                <h3>LinkedIn</h3>
-                <p>linkedin.com/in/ammaarr</p>
-            </a>
-            <a href="https://github.com/ammaarr14" target="_blank" class="contact-card">
-                <img src="GitHub_Invertocat_Logo.svg.png" alt="GitHub" class="contact-icon-img">
-                <h3>GitHub</h3>
-                <p>github.com/ammaarr14</p>
-            </a>
-        </div>
-    </div>
-</section>
-
-<footer>
-    <p>© 2026 Ammaar Abdullah. All rights reserved.</p>
-    <p class="footer-quote">" Carpe Diem "</p>
-</footer>
-
-<script>
-    const menuToggle = document.querySelector(".menu-toggle");
-    const primaryNavigation = document.querySelector("#primary-navigation");
-
-    const setNavigationOpen = (isOpen) => {
-        menuToggle.setAttribute("aria-expanded", String(isOpen));
-        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
-        primaryNavigation.classList.toggle("is-open", isOpen);
-    };
-
-    menuToggle.addEventListener("click", () => {
-        setNavigationOpen(menuToggle.getAttribute("aria-expanded") !== "true");
-    });
-
-    primaryNavigation.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => setNavigationOpen(false));
-    });
-
-    const certificateDialog = document.querySelector(".certificate-dialog");
-    const certificateDialogTitle = document.querySelector("#certificate-dialog-title");
-    const certificateDialogImage = document.querySelector(".certificate-dialog-image");
-
-    document.querySelectorAll(".certificate-card").forEach((card) => {
-        card.addEventListener("click", () => {
-            certificateDialogTitle.textContent = card.dataset.certificateTitle;
-            certificateDialogImage.src = card.dataset.certificateImage;
-            certificateDialogImage.alt = card.dataset.certificateTitle;
-            certificateDialog.showModal();
-        });
-    });
-
-    document.querySelector(".certificate-dialog-close").addEventListener("click", () => {
-        certificateDialog.close();
-    });
-
-    certificateDialog.addEventListener("click", (event) => {
-        if (event.target === certificateDialog) {
-            certificateDialog.close();
-        }
-    });
-
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && certificateDialog.open) {
-            event.preventDefault();
-            certificateDialog.close();
-            return;
-        }
-
-        if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-            setNavigationOpen(false);
-            menuToggle.focus();
-        }
-    });
-
-    window.addEventListener("resize", () => {
-        if (window.innerWidth > 768) {
-            setNavigationOpen(false);
-        }
-    });
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
