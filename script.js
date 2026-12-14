@@ -33,7 +33,7 @@ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
 // Twinkling dots across the page
 const dots = document.querySelector('.dots');
-for (let i = 0; i < 140; i++) {
+for (let i = 0; i < 500; i++) {
   const dot = document.createElement('i');
   dot.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;animation-duration:${2 + Math.random() * 3}s;animation-delay:${Math.random() * 2}s`;
   dots.appendChild(dot);
